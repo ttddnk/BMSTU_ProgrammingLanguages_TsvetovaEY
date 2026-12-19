@@ -1,0 +1,28 @@
+разбор завершён без ошибок
+Program[Демо]
+    Decl[лимит : целое]
+        Number[10]
+    Decl[сумма : целое]
+        Number[0]
+    Decl[шаг : целое]
+        Number[1]
+    While
+        BinOp[<=]
+            Name[шаг]
+            Name[лимит]
+        If
+            BinOp[==]
+                BinOp[%]
+                    Name[шаг]
+                    Number[2]
+                Number[0]
+            Assign[сумма +=]
+                Name[шаг]
+        else
+            Print
+                String[нечётный шаг]
+        Assign[шаг +=]
+            Number[1]
+    Print
+        Name[сумма]
+    Return
