@@ -1,0 +1,43 @@
+ 0 LOAD_CONST    0 ; 10
+ 1 STORE_VAR     0 ; лимит
+ 2 LOAD_CONST    1 ; 0
+ 3 STORE_VAR     1 ; сумма
+ 4 LOAD_CONST    2 ; 1
+ 5 STORE_VAR     2 ; шаг
+ 6 LOAD_VAR      0 ; лимит
+ 7 LOAD_VAR      2 ; шаг
+ 8 LT
+ 9 NOT
+10 JUMP_IF_FALSE 29
+11 LOAD_VAR      2 ; шаг
+12 LOAD_CONST    3 ; 2
+13 MOD
+14 LOAD_CONST    1 ; 0
+15 EQ
+16 JUMP_IF_FALSE 22
+17 LOAD_VAR      1 ; сумма
+18 LOAD_VAR      2 ; шаг
+19 ADD
+20 STORE_VAR     1 ; сумма
+21 JUMP_FWD      24
+22 LOAD_CONST    4 ; 'нечётный шаг'
+23 PRINT
+24 LOAD_VAR      2 ; шаг
+25 LOAD_CONST    2 ; 1
+26 ADD
+27 STORE_VAR     2 ; шаг
+28 LOOP          6
+29 LOAD_VAR      1 ; сумма
+30 PRINT
+31 HALT
+32 HALT
+глубина стека по симуляции компилятора: 2
+--- вывод программы ---
+нечётный шаг
+нечётный шаг
+нечётный шаг
+нечётный шаг
+нечётный шаг
+30
+--- конец вывода ---
+глубина стека при исполнении: 2
