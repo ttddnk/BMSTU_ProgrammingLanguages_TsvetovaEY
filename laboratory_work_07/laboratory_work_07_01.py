@@ -81,20 +81,6 @@ label(-1.5, -4.6, "y = (x+2)(x+1)(x-1.5)", 9, "left", "darkgreen")
 label(3.2, 5.5, "y = -2x + 10", 9, "left", "darkgreen")
 
 screen.update()
-
-if s:
-    try:
-        xv = float(s.replace(",", "."))
-        yv = f(xv)
-        print("вариант 27")
-        print("X = {0:.2f} Y = {1:.2f}".format(xv, yv))
-        if X_MIN <= xv <= X_MAX and Y_MIN <= yv <= Y_MAX:
-            t.penup()
-            t.goto(xv*K, yv*K)
-            t.dot(10, "green")
-            label(xv + 0.15, yv + 0.3, "({0:.2f}; {1:.2f})".format(xv, yv), 10, "left", "green")
-            screen.update()
-    except ValueError:
-        print("Нужно ввести число")
+#
 
 turtle.done()
